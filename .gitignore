@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+data/
+raw_data/
+restricted_data/
+*.csv
+*.xlsx
+*.sav
+*.dta
+.env
+.env.*
+.DS_Store
+Thumbs.db
+.vscode/
