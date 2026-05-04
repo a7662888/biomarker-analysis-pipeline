@@ -1,0 +1,6 @@
+variable_name,label,biomarker_family,unit,assay_platform,batch_column,detection_limit_rule,analysis_role,notes
+participant_id,De-identified participant identifier,administrative,,,,"",id,Must be unique within analysis dataset
+collection_date,Sample collection date,administrative,,,,"",covariate,Use ISO date format when possible
+abeta42,Amyloid beta 42,amyloid,pg/mL,,,document,candidate_predictor,
+ptau181,Phosphorylated tau 181,tau,pg/mL,,,document,candidate_predictor,
+nfl,Neurofilament light chain,neurodegeneration,pg/mL,,,document,candidate_predictor,

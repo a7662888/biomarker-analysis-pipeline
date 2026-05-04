@@ -7,6 +7,7 @@ data/
 raw_data/
 restricted_data/
 *.csv
+!data_schema/*.csv
 *.xlsx
 *.sav
 *.dta
